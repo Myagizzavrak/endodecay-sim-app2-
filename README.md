@@ -16,8 +16,8 @@ If you wish to clone this repository and execute the computational twin or the p
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/Myagizzavrak/endodecay-sim-app.git](https://github.com/Myagizzavrak/endodecay-sim-app.git)
-cd endodecay-sim-app
+git clone [https://github.com/Myagizzavrak/endodecay-sim-app2-.git](https://github.com/Myagizzavrak/endodecay-sim-app2-.git)
+cd endodecay-sim-app2-
 2. Install Package Dependencies
 Ensure you have Python 3.9+ installed, then execute:
 
@@ -59,12 +59,12 @@ Resource Type: Software / Dataset Suite
 
 Keywords: In-Silico Digital Twin, Stochastic Differential Equations, Milstein Scheme, Cardiorenal Multimorbidity, Paillier Homomorphic Encryption, Computational Endocrinology, Streamlit UI, Open Science, Differential Privacy
 
-Project Source Repository: https://github.com/Myagizzavrak
+Project Source Repository: https://github.com/Myagizzavrak/endodecay-sim-app2-
 
 Official Abstract / Description:
 EndoDecay-Sim v14.12 introduces an advanced computational framework establishing a mechanics-driven digital twin for longitudinal endothelial degradation and systemic cardiorenal multimorbidity tracking. Utilizing a multivariate synthetic population generator (N=10,000), the platform models microvascular decay across a 120-month clinical horizon via a vectorized, HPC-optimized Milstein SDE solver. Organ cross-talk is captured continuously through an integrated EnhancedCardiorenalTopology spanning Endothelium, Heart, Kidney, Inflammation, and Metabolism axes. To preserve clinical data privacy, a federated 2048-bit Paillier Homomorphic Encryption protocol is deployed, enhanced with L2-Norm Clipping for robust Differential Privacy (DP) running a true weighted FedAvg pipeline. The Streamlit interface presents a physician decision support dashboard featuring real-time Kaplan-Meier survival curves with Greenwood CI bounds and OLS multi-organ scatter alignments.
 
 🔓 Open-Science and Licensing
-Released under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license. Developed as an independent research project to foster global computational reproducibility, in-silico validation, and open-access collaborative frameworks across mathematical endocrinology, cardiology, nefroloji, and computer science.
+Released under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license. Developed as an independent research project to foster global computational reproducibility, in-silico validation, and open-access collaborative frameworks across mathematical endocrinology, cardiology, nephrology, and computer science.
 
 Copyright (c) 2026 Muhammet Yağız Zavrak. All rights reserved.
