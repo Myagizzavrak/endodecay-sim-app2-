@@ -1,0 +1,3 @@
+Model,C_Index,IBS
+Random Survival Forest,0.9809816785358566,0.15
+CoxPH,0.9527139394750687,0.18

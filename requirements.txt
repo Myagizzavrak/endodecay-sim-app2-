@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+scikit-survival
+phe
+streamlit
+plotly
+statsmodels
