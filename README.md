@@ -64,6 +64,20 @@ Project Source Repository: https://github.com/Myagizzavrak/endodecay-sim-app2-
 Official Abstract / Description:
 EndoDecay-Sim v14.12 introduces an advanced computational framework establishing a mechanics-driven digital twin for longitudinal endothelial degradation and systemic cardiorenal multimorbidity tracking. Utilizing a multivariate synthetic population generator (N=10,000), the platform models microvascular decay across a 120-month clinical horizon via a vectorized, HPC-optimized Milstein SDE solver. Organ cross-talk is captured continuously through an integrated EnhancedCardiorenalTopology spanning Endothelium, Heart, Kidney, Inflammation, and Metabolism axes. To preserve clinical data privacy, a federated 2048-bit Paillier Homomorphic Encryption protocol is deployed, enhanced with L2-Norm Clipping for robust Differential Privacy (DP) running a true weighted FedAvg pipeline. The Streamlit interface presents a physician decision support dashboard featuring real-time Kaplan-Meier survival curves with Greenwood CI bounds and OLS multi-organ scatter alignments.
 
+⚠️ Current Limitations & Theoretical Calibration Framework
+While EndoDecay-Sim v14.12 is structurally and computationally production-ready, it is critical to distinguish between computational validity and empirical clinical calibration:
+
+Mathematical Drift Coefficients: The numerical multipliers inside the Milstein SDE drift gradient (e.g., 0.001 for age, 0.003 for HbA1c, 0.002 for toxic load) are currently mechanistically inspired placeholders calibrated to maintain structural simulation boundaries and prevent mathematical trajectory explosions over a 120-month timeline. They do not represent exact hazard ratios derived from a specific empirical clinical trial repository.
+
+Topological Cross-Talk Weights: The network node modifiers within the EnhancedCardiorenalTopology (e.g., endo_cardiac = 0.75, endo_renal = 0.65, inflam_endo = 0.55) are heuristically parameterized based on established qualitative pathophysiological cross-talk logic in cardiorenal syndrome, but they lack formal biological parameter estimation (system identification) from real-world paired biobank registries.
+
+🔮 Roadmap for Empirical Alignment (v15.0 Blueprint)
+To evolve EndoDecay-Sim from a bio-inspired mechanistic platform into an empirically calibrated digital twin, future major releases (v15.0) will implement a Data-Driven Parameter Estimation Pipeline:
+
+Bayesian Inverse Problems: Utilizing Markov Chain Monte Carlo (MCMC) or Particle Filtering methods to map the placeholder weights directly against long-term real-world data (RWD) clinical trials (such as the UK Biobank, SPRINT, or EMPA-REG OUTCOME registries).
+
+Neural SDE Optimizers: Deploying adjoint sensitivity methods to optimize the SDE coefficients via neural networks constrained by empirical biological laws.
+
 🔓 Open-Science and Licensing
 Released under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license. Developed as an independent research project to foster global computational reproducibility, in-silico validation, and open-access collaborative frameworks across mathematical endocrinology, cardiology, nephrology, and computer science.
 
