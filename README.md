@@ -6,7 +6,7 @@ Welcome to the official deployment repository for **EndoDecay-Sim v14.12**. This
 
 ## 🌐 Live Interactive Dashboard
 You can access and test the live, reactive web application deployed on Streamlit Cloud without installing any local dependencies:
-👉 **[Live Simulation Demo Link](https://endodecay-sim-app-jp4wufjjemvbsnxxyj9xev.streamlit.app/)**
+👉 **[Live Simulation Demo Link](https://avd9sajwiyrcgrrmunesjx.streamlit.app/)**
 
 ---
 
