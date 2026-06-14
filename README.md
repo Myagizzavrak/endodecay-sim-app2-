@@ -14,7 +14,7 @@ You can access and test the live, reactive web application deployed on Streamlit
 
 When archiving this project version on Zenodo to generate your permanent DOI, utilize the following standardized academic metadata block:
 
-* **Publication Title:** `EndoDecay-Sim v14.12: Hybrid In-Silico Digital Twin Platform for Cardiorenal Multimorbidity Tracking with Homomorphic Encryption Protocol`
+* **Publication Title:** `EndoDecay-Sim: A Hybrid In-Silico Digital Twin Platform for Cardiorenal Multimorbidity Tracking with Homomorphic Encryption`
 * **Resource Type:** Software / Dataset Suite
 * **Keywords:** `In-Silico Digital Twin`, `Stochastic Differential Equations`, `Milstein Scheme`, `Cardiorenal Multimorbidity`, `Paillier Homomorphic Encryption`, `Computational Endocrinology`, `Streamlit UI`, `Open Science`, `Differential Privacy`
 
