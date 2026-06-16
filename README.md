@@ -42,7 +42,7 @@ app.py: The production-grade Streamlit frontend implementation providing physici
 
 requirements.txt: The definitive list of pinned package dependencies (numpy, pandas, scikit-survival, phe, plotly, streamlit).
 
-EndoDecay_Sim_v14_Final_Data.csv: The primary 11-column physiological outcome matrix tracking 10,000 virtual subjects across a 120-month clinical timeline.
+EndoDecay_Sim_v14_Final_Data.csv: The primary 16-column physiological outcome matrix tracking 10,000 virtual subjects across a 120-month clinical timeline.
 
 EndoDecay_Sim_v14_Survival_Data.csv: High-resolution month-by-month baseline Kaplan-Meier survival probabilities.
 
@@ -81,4 +81,4 @@ Neural SDE Optimizers: Deploying adjoint sensitivity methods to optimize the SDE
 🔓 Open-Science and Licensing
 Released under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license. Developed as an independent research project to foster global computational reproducibility, in-silico validation, and open-access collaborative frameworks across mathematical endocrinology, cardiology, nephrology, and computer science.
 
-Copyright (c) 2026 Muhammet Yağız Zavrak. All rights reserved.
+Copyright (c) 2026 Muhammet Yagiz Zavrak. All rights reserved.
